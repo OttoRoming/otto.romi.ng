@@ -1,4 +1,14 @@
 <!doctype html>
+
+{% macro _88(href, src, alt) %}
+<a href="{{href}}">
+    <img
+        src="/static/88x31/{{src}}"
+        alt="{{alt}}"
+    />
+</a>
+{% endmacro %}
+
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
@@ -29,102 +39,40 @@
 
             {% block content %} {% endblock %}
 
-            <footer>
-                <a href="https://www.alpinelinux.org/">
-                    <img
-                        src="/static/88x31/alpinelinux.gif"
-                        alt="alpine linux"
-                    />
-                </a>
-                <a href="https://archive.org/">
-                    <img
-                        src="/static/88x31/archive.gif"
-                        alt="internet archive"
-                    />
-                </a>
-                <a href="https://archlinux.org/">
-                    <img src="/static/88x31/archlinux.gif" alt="arch linux" />
-                </a>
-                <!--<a href="https://youtu.be/FtutLA63Cp8">
-                    <img src="/static/88x31/badapple.gif" alt="bad apple!!" />
-                </a>-->
-                <a href="https://chimera-linux.org">
-                    <img
-                        src="/static/88x31/chimera-linux.png"
-                        alt="chimera linux"
-                    />
-                </a>
-                <a href="https://coolinggrooling.online/">
-                    <img
-                        src="/static/88x31/coolinggrooling.gif"
-                        alt="cooling grooling"
-                    />
-                </a>
-                <a href="https://eightyeightthirty.one/">
-                    <img
-                        src="/static/88x31/eightyeightthirtyone.gif"
-                        alt="eighty eight thirty one"
-                    />
-                </a>
-                <a href="https://fmhy.net/">
-                    <img
-                        src="/static/88x31/fmhy.gif"
-                        alt="free media heck yeah"
-                    />
-                </a>
-                <a href="https://gutenberg.org/">
-                    <img
-                        src="/static/88x31/gutenberg.gif"
-                        alt="project gutenberg"
-                    />
-                </a>
-                <a href="https://knaben.org/">
-                    <img src="/static/88x31/knaben.gif" alt="knaben" />
-                </a>
-                <a href="https://ladybird.org/">
-                    <img src="/static/88x31/ladybird.gif" alt="ladybird" />
-                </a>
-                <!--<a href="https://laingame.net/">
-                    <img src="/static/88x31/lain.gif" alt="lain" />
-                </a>-->
-                <a href="https://airvpn.org/">
-                    <img src="/static/88x31/airvpn.png" alt="airvpn" />
-                </a>
-                <a href="https://www.qbittorrent.org/">
-                    <img
-                        src="/static/88x31/qbittorrent.gif"
-                        alt="qbittorrent"
-                    />
-                </a>
-                <a href="http://thorsson.tplinkdns.com:55744/">
-                    <img
-                        src="/static/88x31/thorssontplinkdns.gif"
-                        alt="thorsson tplink dns"
-                    />
-                </a>
-                <a href="https://rust-lang.org/">
-                    <img
-                        src="/static/88x31/rustlang.gif"
-                        alt="rust programming language"
-                    />
-                </a>
-                <a href="https://www.thunderbird.net/">
-                    <img
-                        src="/static/88x31/thunderbird.gif"
-                        alt="thunderbird"
-                    />
-                </a>
-                <a href="https://www.microsoft.com/en-us/servicesagreement/">
-                    <img src="/static/88x31/tos.gif" alt="terms of service" />
-                </a>
-                <!--<a href="https://vencord.dev/">
-                    <img src="/static/88x31/vencord.gif" alt="vencord" />
-                </a>-->
-                <a href="https://webring.lysator.liu.se/link/otro/prev"
-                    >previous</a
-                >
-                <a href="https://webring.lysator.liu.se/link/otro/next">next</a>
-            </footer>
         </main>
+
+        <footer>
+            <div class="_88s">
+                {{_88("https://www.alpinelinux.org/", "alpinelinux.gif", "alpine linux")}}
+                {{_88("https://archive.org/", "archive.gif", "internet archive")}}
+                {{_88("https://archlinux.org/", "archlinux.gif", "arch linux")}}
+                {{_88("https://youtu.be/FtutLA63Cp8/", "badapple.gif", "bad apple!!")}}
+                {{_88("https://chimera-linux.org/", "chimera-linux.png", "chimera linux")}}
+                {{_88("https://coolinggrooling.online/", "coolinggrooling.gif", "cooling grooling")}}
+                {{_88("https://eightyeightthirty.one/", "eightyeightthirtyone.gif", "eighty eight thirty one")}}
+                {{_88("https://fmhy.net/", "fmhy.gif", "free media heck yeah")}}
+                {{_88("https://gutenberg.org/", "gutenberg.gif", "project gutenberg")}}
+                {{_88("https://knaben.org/", "knaben.gif", "knaben")}}
+                {{_88("https://ladybird.org/", "ladybird.gif", "ladybird")}}
+                {{_88("https://laingame.net/", "lain.gif", "lain")}}
+                {{_88("https://airvpn.org/", "airvpn.png", "airvpn")}}
+                {{_88("https://qbittorrent.org/", "qbittorrent.gif", "qbittorrent")}}
+                {{_88("http://thorsson.tplinkdns.com:55744/", "thorssontplinkdns.gif", "thorsson tplink dns")}}
+                {{_88("https://rust-lang.org/", "rustlang.gif", "rust programming language")}}
+                {{_88("https://thunderbird.net/", "thunderbird.gif", "thunderbird")}}
+                {{_88("https://www.telia.se/om/villkor", "tos.gif", "terms of service")}}
+                {{_88("https://vencord.dev/", "vencord.gif", "vencord")}}
+                {{_88("https://www.defectivebydesign.org/drm-free", "drmfree.png", "all our files are drm free")}}
+                {{_88("https://www.w3.org/support-us/donate/", "iheartvalidator.png", "i love validator")}}
+                {{_88("https://validator.w3.org/nu/?doc=https%3A%2F%2Fotto.romi.ng%2F", "html40.png", "w3c valid html 4.0")}}
+            </div>
+            <div class="webring">
+                <a href="https://webring.lysator.liu.se/link/otro/prev"
+                    >&larr;</a
+                >
+                <a href="https://webring.lysator.liu.se/link/otro/next">&rarr;</a>
+            </div>
+        </footer>
+
     </body>
 </html>
